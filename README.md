@@ -196,4 +196,4 @@ See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgements
 
-This study is not to be used for commercial purposes. The dataset is intended for research and educational purposes only. This dataset was sourced from online sources and is not intended to infringe on any copyrights. If you have any concerns or requests regarding the dataset, please contact the repository owner.# Soil-Classification-Dataset
+This study is not to be used for commercial purposes. The dataset is intended for research and educational purposes only. This dataset was sourced from online sources and is not intended to infringe on any copyrights. If you have any concerns or requests regarding the dataset, please contact the repository owner.
