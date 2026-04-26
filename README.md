@@ -36,7 +36,7 @@ This study introduces an advanced Artificial Intelligence (AI) framework for soi
 
 ## Dataset
 
-Both dataset consists of images of **7** different soil types. 
+Both datasets consist of images of **7** different soil types. 
 
 The **Soil Classification Dataset** is structured to facilitate the classification of various soil types based on images. The dataset includes images of the following soil types:
 
@@ -52,14 +52,17 @@ The dataset is organized into folders, each named after a specific soil type, co
 
 ```text
 Soil-Classification-Dataset/
-    Alluvial Soil/
-        image1.jpg
-        image2.jpg
+    Original-Dataset/
+        Alluvial_Soil/
+            image1.jpg
+            ...
+        Black_Soil/
+            ...
         ...
-    Black Soil/
-        image1.jpg
+    CyAUG-Dataset/
+        Alluvial_Soil/
+            ...
         ...
-    ...
 ```
 
 ### Download
@@ -142,6 +145,20 @@ To use this dataset for your research or project:
 
     Check the **[Code](https://github.com/Phantom-fs/Agro-Companion-Modules)** for detailed usage.
 
+## Soil Explorer Dashboard
+
+To help visualize and explore the dataset, we have developed the **Soil Explorer**—a premium React-based dashboard. It provides:
+- **Dataset Statistics**: Real-time counts of original and CyAUG samples.
+- **Visual Gallery**: Interactive browsing of soil types and sample previews.
+- **Earthy Aesthetics**: A custom-designed UI tailored for agricultural research.
+
+To launch the explorer:
+```sh
+cd soil-explorer
+npm install
+npm run dev
+```
+
 ## Citation
 
 If you are using any of the derived dataset, please cite the following paper:
@@ -179,4 +196,4 @@ See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgements
 
-This study is not to be used for commercial purposes. The dataset is intended for research and educational purposes only. This dataset was sourced from online sources and is not intended to infringe on any copyrights. If you have any concerns or requests regarding the dataset, please contact the repository owner.
+This study is not to be used for commercial purposes. The dataset is intended for research and educational purposes only. This dataset was sourced from online sources and is not intended to infringe on any copyrights. If you have any concerns or requests regarding the dataset, please contact the repository owner.# Soil-Classification-Dataset

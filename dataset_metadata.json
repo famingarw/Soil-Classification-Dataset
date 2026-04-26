@@ -1,0 +1,188 @@
+{
+    "original": {
+        "Alluvial_Soil": {
+            "count": 52,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "101.jpg",
+                "103.jpg",
+                "104.jpg",
+                "105.jpg",
+                "11.jpg"
+            ]
+        },
+        "Arid_Soil": {
+            "count": 284,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "101.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg",
+                "106.jpg"
+            ]
+        },
+        "Black_Soil": {
+            "count": 255,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "102.jpg",
+                "102a.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg"
+            ]
+        },
+        "Laterite_Soil": {
+            "count": 219,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "101.jpg",
+                "102.jpg",
+                "102a.jpg",
+                "103.jpg",
+                "104.jpg",
+                "106.jpg"
+            ]
+        },
+        "Mountain_Soil": {
+            "count": 201,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "102.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg",
+                "105.jpg"
+            ]
+        },
+        "Red_Soil": {
+            "count": 109,
+            "samples": [
+                "1.jpg",
+                "11.jpg",
+                "12.jpg",
+                "13.jpg",
+                "13a.jpg",
+                "14.jpg",
+                "15.jpg",
+                "16.jpg"
+            ]
+        },
+        "Yellow_Soil": {
+            "count": 69,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "106.jpg",
+                "11.jpg",
+                "12.jpg",
+                "12a.jpg",
+                "12b.jpg",
+                "14.jpg"
+            ]
+        }
+    },
+    "cyaug": {
+        "Alluvial_Soil": {
+            "count": 693,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "101.jpg",
+                "103.jpg",
+                "104.jpg",
+                "105.jpg",
+                "11.jpg"
+            ]
+        },
+        "Arid_Soil": {
+            "count": 284,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "101.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg",
+                "106.jpg"
+            ]
+        },
+        "Black_Soil": {
+            "count": 1173,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "102.jpg",
+                "102a.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg"
+            ]
+        },
+        "Laterite_Soil": {
+            "count": 219,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "101.jpg",
+                "102.jpg",
+                "102a.jpg",
+                "103.jpg",
+                "104.jpg",
+                "106.jpg"
+            ]
+        },
+        "Mountain_Soil": {
+            "count": 201,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "100.jpg",
+                "102.jpg",
+                "103.jpg",
+                "104.jpg",
+                "104a.jpg",
+                "105.jpg"
+            ]
+        },
+        "Red_Soil": {
+            "count": 1126,
+            "samples": [
+                "1.jpg",
+                "11.jpg",
+                "12.jpg",
+                "13.jpg",
+                "13a.jpg",
+                "14.jpg",
+                "15.jpg",
+                "16.jpg"
+            ]
+        },
+        "Yellow_Soil": {
+            "count": 1401,
+            "samples": [
+                "1.jpg",
+                "10.jpg",
+                "106.jpg",
+                "11.jpg",
+                "12.jpg",
+                "12a.jpg",
+                "12b.jpg",
+                "14.jpg"
+            ]
+        }
+    }
+}
